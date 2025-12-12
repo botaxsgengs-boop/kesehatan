@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Layanan — GOHEALTHY</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="layanan.css">
+</head>
+<body>
+    <header class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="container">
+            <a class="brand" href="home.html">
+                <img src="logo.jpg" alt="GOHEALTHY logo" width="48" height="48" />
+                <span>GOHEALTHY</span>
+            </a>
+
+            <button id="menu-toggle" aria-controls="nav-list" aria-expanded="false" class="menu-toggle" aria-label="Buka menu">☰</button>
+
+            <nav id="nav-list" class="nav-menu" role="navigation">
+                <ul>
+                    <li><a href="home.html">Beranda</a></li>
+                    <li><a href="informasi-publik.html">Informasi Publik</a></li>
+                    <li><a href="layanan.html" aria-current="page">Layanan</a></li>
+                    <li><a href="toko.html">Toko</a></li>
+                    <li><a href="kontak-kami.html">Kontak Kami</a></li>
+                </ul>
+            </nav>
+
+            <div id="auth-area" class="auth-area" aria-live="polite">
+                <button id="auth-open" class="btn btn-primary" aria-label="Buka modal login">Masuk</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" aria-label="Layanan Kami Hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="subtle-badge">Layanan Terpercaya</div>
+                <h1>Layanan Kami</h1>
+                <p>Temukan berbagai layanan kesehatan berkualitas tinggi untuk menjaga kesehatan keluarga Anda. Dari konsultasi dokter hingga perawatan spesialis, semua tersedia dengan mudah.</p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-icon">🏥</span>
+                        <span class="stat-number">8+</span>
+                        <span class="stat-label">Layanan</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-icon">👨‍⚕️</span>
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Dokter</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-icon">⭐</span>
+                        <span class="stat-number">4.8</span>
+                        <span class="stat-label">Rating</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="wrap" style="padding:28px 0;">
+        <section class="services-grid" aria-label="Daftar layanan">
+            <article class="service-card">
+                <div class="service-top">
+                  <div class="service-icon">💬</div>
+                  <div>
+                    <h3 class="service-title">Konsultasi Dokter</h3>
+                    <div class="service-meta">Konsultasi umum & spesialis (online/tatap muka)</div>
+                  </div>
+                </div>
+                <p class="service-desc">Konsultasi cepat dengan dokter umum dan jadwal spesialis terjangkau melalui telemedicine atau kunjungan.</p>
+                <div class="service-details" style="display:none;">
+                  <h4>Detail Layanan:</h4>
+                  <ul>
+                    <li>Konsultasi dokter umum: Rp 50.000 - Rp 100.000</li>
+                    <li>Konsultasi spesialis: Rp 150.000 - Rp 300.000</li>
+                    <li>Telemedicine: Diskon 20% untuk konsultasi online</li>
+                    <li>Jadwal fleksibel: Senin - Minggu, 08:00 - 20:00</li>
+                    <li>Follow-up gratis dalam 7 hari</li>
+                  </ul>
+                  <p><strong>Persyaratan:</strong> Kartu identitas, riwayat kesehatan (jika ada)</p>
+                </div>
+                <p class="service-actions">
+                  <a href="#" class="btn btn-primary btn-book"><span class="icon">💬</span>Pesan layanan</a>
+                  <a href="#" class="btn btn-outline btn-details">Detail →</a>
+                </p>
+            </article>
+
+            <article class="service-card">
+                <div class="service-top">
+                  <div class="service-icon">🧪</div>
+                  <div>
+                    <h3 class="service-title">Laboratorium</h3>
+                    <div class="service-meta">Pemeriksaan darah, urine, PCR & panel lengkap</div>
+                  </div>
+                </div>
+                <p class="service-desc">Hasil cepat, paket lab rutin dan paket pemeriksaan pra-kerja / pra-operasi tersedia.</p>
+                <div class="service-details" style="display:none;">
+                  <h4>Detail Layanan:</h4>
+                  <ul>
+                    <li>Pemeriksaan darah lengkap: Rp 75.000 - Rp 150.000</li>
+                    <li>Test PCR COVID-19: Rp 275.000</li>
+                    <li>Paket pra-nikah: Rp 500.000</li>
+                    <li>Paket pra-kerja: Rp 350.000</li>
+                    <li>Hasil dalam 1-3 hari kerja</li>
+                  </ul>
+                  <p><strong>Persyaratan:</strong> Puasa 8-12 jam untuk pemeriksaan darah, kartu identitas</p>
+                </div>
+                <p class="service-actions">
+                  <a href="#" class="btn btn-primary btn-book"><span class="icon">🧪</span>Pesan layanan</a>
+                  <a href="#" class="btn btn-outline btn-details">Detail →</a>
+                </p>
+            </article>
+
+            <article class="service-card">
+                <div class="service-top">
+                  <div class="service-icon">💉</div>
+                  <div>
+                    <h3 class="service-title">Imunisasi & Vaksin</h3>
+                    <div class="service-meta">Program imunisasi anak & booster dewasa</div>
+                  </div>
+                </div>
+                <p class="service-desc">Vaksinasi lengkap sesuai jadwal nasional serta program booster musiman.</p>
+                <div class="service-details" style="display:none;">
+                  <h4>Detail Layanan:</h4>
+                  <ul>
+                    <li>Vaksinasi anak lengkap: Rp 2.500.000 - Rp 3.500.000</li>
+                    <li>Booster dewasa (COVID-19): Rp 150.000</li>
+                    <li>Vaksin influenza musiman: Rp 250.000</li>
+                    <li>Konsultasi vaksinasi gratis</li>
+                    <li>Jadwal sesuai rekomendasi WHO/IDAI</li>
+                  </ul>
+                  <p><strong>Persyaratan:</strong> Kartu identitas, buku kesehatan anak (untuk anak), riwayat alergi</p>
+                </div>
+                <p class="service-actions">
+                  <a href="#" class="btn btn-primary btn-book"><span class="icon">💉</span>Pesan layanan</a>
+                  <a href="#" class="btn btn-outline btn-details">Detail →</a>
+                </p>
+            </article>
+
+            <article class="service-card">
+                <div class="service-top">
+                  <div class="service-icon">🦷</div>
+                  <div>
+                    <h3 class="service-title">Kesehatan Gigi</h3>
+                    <div class="service-meta">Pemeriksaan, pembersihan, pencabutan & tambal</div>
+                  </div>
+                </div>
+                <p class="service-desc">Perawatan gigi komprehensif untuk anak dan dewasa dengan fasilitas steril modern.</p>
+                <div class="service-details" style="display:none;">
+                  <h4>Detail Layanan:</h4>
+                  <ul>
+                    <li>Pemeriksaan gigi rutin: Rp 50.000</li>
+                    <li>Pembersihan karang gigi (scaling): Rp 150.000 - Rp 250.000</li>
+                    <li>Tambal gigi: Rp 200.000 - Rp 500.000</li>
+                    <li>Pencabutan gigi: Rp 100.000 - Rp 300.000</li>
+                    <li>Perawatan ortodonti konsultasi: Rp 150.000</li>
+                  </ul>
+                  <p><strong>Persyaratan:</strong> Kartu identitas, riwayat kesehatan gigi</p>
+                </div>
+                <p class="service-actions">
+                  <a href="#" class="btn btn-primary btn-book"><span class="icon">🦷</span>Pesan layanan</a>
+                  <a href="#" class="btn btn-outline btn-details">Detail →</a>
+                </p>
+            </article>
+
+            <article class="service-card">
+                <div class="service-top">
+                  <div class="service-icon">🧠</div>
+                  <div>
+                    <h3 class="service-title">Konseling & Kesehatan Mental</h3>
+                    <div class="service-meta">Psikolog & konselor — sesi privat</div>
+                  </div>
+                </div>
+                <p class="service-desc">Sesi konseling individu/keluarga, program manajemen stres dan intervensi psikologis.</p>
+                <div class="service-details" style="display:none;">
+                  <h4>Detail Layanan:</h4>
+                  <ul>
+                    <li>Konseling individu: Rp 150.000 - Rp 250.000 per sesi</li>
+                    <li>Konseling keluarga: Rp 300.000 per sesi</li>
+                    <li>Program manajemen stres: Rp 500.000 (paket 5 sesi)</li>
+                    <li>Intervensi psikologis: Rp 200.000 - Rp 400.000</li>
+                    <li>Sesi online tersedia</li>
+                  </ul>
+                  <p><strong>Persyaratan:</strong> Kartu identitas, riwayat kesehatan mental (jika ada)</p>
+                </div>
+                <p class="service-actions">
+                  <a href="#" class="btn btn-primary btn-book"><span class="icon">🧠</span>Pesan layanan</a>
+                  <a href="#" class="btn btn-outline btn-details">Detail →</a>
+                </p>
+            </article>
+
+            <article class="service-card">
+                <div class="service-top">
+                  <div class="service-icon">🏥</div>
+                  <div>
+                    <h3 class="service-title">Home Care</h3>
+                    <div class="service-meta">Perawatan di rumah untuk pasien pasca-rawat</div>
+                  </div>
+                </div>
+                <p class="service-desc">Layanan kunjungan perawat, injeksi, perawatan luka dan monitoring di rumah.</p>
+                <div class="service-details" style="display:none;">
+                  <h4>Detail Layanan:</h4>
+                  <ul>
+                    <li>Kunjungan perawat harian: Rp 200.000 - Rp 300.000 per hari</li>
+                    <li>Injeksi dan infus di rumah: Rp 150.000 per kunjungan</li>
+                    <li>Perawatan luka: Rp 100.000 - Rp 250.000 per kunjungan</li>
+                    <li>Monitoring kesehatan: Rp 175.000 per sesi</li>
+                    <li>Paket perawatan pasca-operasi: Rp 500.000 (7 hari)</li>
+                  </ul>
+                  <p><strong>Persyaratan:</strong> Kartu identitas, resep dokter, alamat lengkap</p>
+                </div>
+                <p class="service-actions">
+                  <a href="#" class="btn btn-primary btn-book"><span class="icon">🏠</span>Pesan layanan</a>
+                  <a href="#" class="btn btn-outline btn-details">Detail →</a>
+                </p>
+            </article>
+
+            <article class="service-card">
+                <div class="service-top">
+                  <div class="service-icon">🩺</div>
+                  <div>
+                    <h3 class="service-title">Paket Pemeriksaan (Check-up)</h3>
+                    <div class="service-meta">Executive / Family check-up</div>
+                  </div>
+                </div>
+                <p class="service-desc">Paket lengkap kesehatan tahunan dengan rekomendasi dokter dan laporan terstruktur.</p>
+                <div class="service-details" style="display:none;">
+                  <h4>Detail Layanan:</h4>
+                  <ul>
+                    <li>Paket Executive Check-up: Rp 1.500.000</li>
+                    <li>Paket Family Check-up: Rp 2.000.000 (untuk 4 orang)</li>
+                    <li>Paket Basic Check-up: Rp 750.000</li>
+                    <li>Laporan kesehatan digital</li>
+                    <li>Konsultasi hasil dengan dokter</li>
+                  </ul>
+                  <p><strong>Persyaratan:</strong> Puasa 8-12 jam, kartu identitas</p>
+                </div>
+                <p class="service-actions">
+                  <a href="#" class="btn btn-primary btn-book"><span class="icon">✅</span>Pesan layanan</a>
+                  <a href="#" class="btn btn-outline btn-details">Detail →</a>
+                </p>
+            </article>
+
+            <article class="service-card">
+                <div class="service-top">
+                  <div class="service-icon">🤸</div>
+                  <div>
+                    <h3 class="service-title">Fisioterapi & Rehabilitasi</h3>
+                    <div class="service-meta">Terapi mobilitas & pemulihan pasca-cedera</div>
+                  </div>
+                </div>
+                <p class="service-desc">Program fisioterapi individual dengan alat rehabilitasi modern.</p>
+                <div class="service-details" style="display:none;">
+                  <h4>Detail Layanan:</h4>
+                  <ul>
+                    <li>Sesi fisioterapi individu: Rp 150.000 - Rp 250.000 per sesi</li>
+                    <li>Rehabilitasi pasca-operasi: Rp 200.000 - Rp 350.000 per sesi</li>
+                    <li>Terapi olahraga: Rp 125.000 per sesi</li>
+                    <li>Paket rehabilitasi lengkap: Rp 1.000.000 (10 sesi)</li>
+                    <li>Konsultasi awal gratis</li>
+                  </ul>
+                  <p><strong>Persyaratan:</strong> Kartu identitas, rujukan dokter (jika ada), riwayat cedera</p>
+                </div>
+                <p class="service-actions">
+                  <a href="#" class="btn btn-primary btn-book"><span class="icon">🤸</span>Pesan layanan</a>
+                  <a href="#" class="btn btn-outline btn-details">Detail →</a>
+                </p>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <div>© 2025 GOHEALTHY</div>
+            <div>Pesan layanan dan informasi layanan kami</div>
+        </div>
+    </footer>
+
+    <!-- Booking modal (used by layanan.js) -->
+    <div class="booking-modal" role="dialog" aria-hidden="true">
+      <div class="booking-dialog" role="document">
+        <h3>Booking Layanan</h3>
+        <form>
+          <div class="form-group">
+            <label for="book-service">Layanan</label>
+            <input id="book-service" class="input" name="service" readonly>
+          </div>
+          <div class="form-group">
+            <label for="book-name">Nama</label>
+            <input id="book-name" class="input" name="name" required>
+          </div>
+          <div class="form-group">
+            <label for="book-phone">Nomor Telepon</label>
+            <input id="book-phone" class="input" name="phone" required>
+          </div>
+          <div class="form-group">
+            <label for="book-time">Waktu yang diinginkan</label>
+            <input id="book-time" class="input" name="time" type="datetime-local">
+          </div>
+          <p style="display:flex;gap:8px;margin-top:8px;">
+            <button type="submit" class="btn btn-primary">Kirim Booking</button>
+            <button type="button" class="btn btn-outline btn-cancel">Batal</button>
+          </p>
+        </form>
+      </div>
+    </div>
+
+    <script src="layanan.js"></script>
+</body>
+</html>

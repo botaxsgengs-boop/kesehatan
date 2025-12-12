@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Toko — GOHEALTHY</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="toko.css">
+</head>
+<body>
+  <header class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a class="brand" href="home.html">
+        <img src="logo.jpg" alt="GOHEALTHY logo" width="48" height="48" />
+        <span>GOHEALTHY</span>
+      </a>
+
+      <button id="menu-toggle" aria-controls="nav-list" aria-expanded="false" class="menu-toggle" aria-label="Buka menu">☰</button>
+
+      <nav id="nav-list" class="nav-menu" role="navigation">
+        <ul>
+          <li><a href="home.html">Beranda</a></li>
+          <li><a href="informasi-publik.html">Informasi Publik</a></li>
+          <li><a href="layanan.html">Layanan</a></li>
+          <li><a href="toko.html" aria-current="page">Toko</a></li>
+          <li><a href="kontak-kami.html">Kontak Kami</a></li>
+        </ul>
+      </nav>
+
+      <div id="auth-area" class="auth-area" aria-live="polite">
+        <button id="auth-open" class="btn btn-primary" aria-label="Buka modal login">Masuk</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section" aria-label="Toko Kami Hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="subtle-badge">Toko Online</div>
+        <h1>Produk Kesehatan Berkualitas</h1>
+        <p>Temukan berbagai produk kesehatan dan suplemen terpercaya untuk menjaga kesehatan keluarga Anda. Dari vitamin hingga obat-obatan, semua tersedia dengan harga terjangkau.</p>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-icon">📦</span>
+            <span class="stat-number">100+</span>
+            <span class="stat-label">Produk</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-icon">⭐</span>
+            <span class="stat-number">4.9</span>
+            <span class="stat-label">Rating</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-icon">🚚</span>
+            <span class="stat-number">24h</span>
+            <span class="stat-label">Pengiriman</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <!-- Product Categories -->
+    <section class="product-categories" aria-labelledby="categories-title">
+      <h2 id="categories-title">Kategori Produk</h2>
+      <div class="categories-grid">
+        <a href="#vitamin" class="category-card">
+          <div class="category-icon">💊</div>
+          <h3>Vitamin & Suplemen</h3>
+          <p>Berbagai vitamin dan suplemen untuk kebutuhan harian</p>
+        </a>
+        <a href="#obat" class="category-card">
+          <div class="category-icon">🩺</div>
+          <h3>Obat-obatan</h3>
+          <p>Obat resep dan non-resep untuk berbagai keluhan</p>
+        </a>
+        <a href="#perawatan" class="category-card">
+          <div class="category-icon">🧴</div>
+          <h3>Perawatan Tubuh</h3>
+          <p>Produk perawatan kulit, rambut, dan tubuh</p>
+        </a>
+        <a href="#ibu-anak" class="category-card">
+          <div class="category-icon">👶</div>
+          <h3>Ibu & Anak</h3>
+          <p>Produk khusus untuk ibu hamil dan anak-anak</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products" aria-labelledby="featured-title">
+      <h2 id="featured-title">Produk Unggulan</h2>
+      <div class="featured-grid">
+        <div class="featured-item">
+          <div class="featured-badge">Terlaris</div>
+          <div class="featured-content">
+            <h3>Vitamin C 1000mg</h3>
+            <p>Suplemen vitamin C tinggi untuk meningkatkan daya tahan tubuh</p>
+            <div class="featured-price">Rp 85.000</div>
+          </div>
+        </div>
+        <div class="featured-item">
+          <div class="featured-badge">Diskon 20%</div>
+          <div class="featured-content">
+            <h3>Multivitamin Complete</h3>
+            <p>Kombinasi vitamin lengkap untuk kesehatan sehari-hari</p>
+            <div class="featured-price">Rp 125.000 <span class="original-price">Rp 150.000</span></div>
+          </div>
+        </div>
+        <div class="featured-item">
+          <div class="featured-badge">Baru</div>
+          <div class="featured-content">
+            <h3>Probiotik Premium</h3>
+            <p>Probiotik untuk kesehatan pencernaan dan sistem imun</p>
+            <div class="featured-price">Rp 95.000</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- All Products -->
+    <section id="products" class="products-section" aria-labelledby="products-title">
+      <h2 id="products-title">Semua Produk</h2>
+      <div class="products-grid" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <!-- Floating Cart Button -->
+  <button id="cart-float" class="btn btn-primary cart-float-btn" aria-label="Keranjang Belanja">
+    🛒
+    <span id="cart-count" class="cart-badge">0</span>
+  </button>
+
+  <!-- Product Details Modal -->
+  <div id="product-modal" class="gh-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="gh-modal-box">
+      <header class="gh-modal-header">
+        <h3 id="pm-title">Produk</h3>
+        <button id="pm-close" class="btn btn-outline" aria-label="Tutup">✕</button>
+      </header>
+      <div class="gh-modal-body" id="pm-body"></div>
+      <footer class="gh-modal-footer">
+        <button id="pm-add" class="btn btn-primary">Tambah ke Keranjang</button>
+        <button id="pm-whatsapp" class="btn btn-outline">Pesan via WhatsApp</button>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Cart Modal -->
+  <div id="cart-modal" class="gh-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="gh-modal-box">
+      <header class="gh-modal-header">
+        <h3>Keranjang</h3>
+        <button id="cart-close" class="btn btn-outline" aria-label="Tutup">✕</button>
+      </header>
+      <div class="gh-modal-body">
+        <ul id="cart-items" style="margin:0; padding-left:18px;"></ul>
+        <div style="display:flex; justify-content:space-between; margin-top:12px; align-items:center;">
+          <div class="muted">Total</div>
+          <div id="cart-total" style="font-weight:900">Rp 0</div>
+        </div>
+      </div>
+      <footer class="gh-modal-footer">
+        <button id="cart-clear" class="btn btn-outline">Kosongkan</button>
+        <button id="cart-checkout" class="btn btn-primary">Checkout via WhatsApp</button>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div id="gh-toast" class="gh-toast" aria-hidden="true" style="display:none"></div>
+
+  <script src="auth.js"></script>
+  <script src="shop.js"></script>
+</body>
+</html>

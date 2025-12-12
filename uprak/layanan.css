@@ -1,0 +1,227 @@
+/* Styles untuk halaman Layanan */
+.services-hero{
+  padding:28px 0;
+  background:linear-gradient(180deg,#f8fff7,#ffffff);
+}
+.services-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:18px;
+  margin-top:14px;
+}
+.service-card{
+  background:#fff;
+  border-radius:12px;
+  padding:16px;
+  border:1px solid rgba(11,58,32,0.04);
+  box-shadow:0 8px 22px rgba(8,38,18,0.03);
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  transition:transform .14s, box-shadow .14s;
+}
+.service-card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 20px 46px rgba(8,38,18,0.08);
+}
+.service-top{display:flex;align-items:center;gap:12px}
+.service-icon{
+  width:56px;height:56px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(180deg, rgba(28,122,52,0.12), rgba(28,122,52,0.04));
+  font-weight:800;color:var(--accent);
+}
+.service-title{font-weight:800;font-size:1.05rem;color:var(--text)}
+.service-desc{color:rgba(11,58,32,0.8);flex:1}
+.service-meta{font-size:13px;color:rgba(11,58,32,0.55)}
+.service-actions{display:flex;gap:10px;align-items:center}
+.btn-book{background:var(--accent);color:#000;padding:8px 12px;border-radius:10px;border:0;cursor:pointer;font-weight:800}
+.btn-details{background:transparent;border:1px solid rgba(11,58,32,0.06);padding:8px 12px;border-radius:10px;cursor:pointer;color:#000}
+
+/* Booking modal */
+.booking-modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,0.6);z-index:1400;padding:18px;backdrop-filter:blur(4px)}
+.booking-modal.open{display:flex;animation:modalFadeIn 0.3s ease-out}
+.booking-dialog{width:100%;max-width:520px;background:linear-gradient(180deg,#ffffff,#f8fff8);border-radius:16px;padding:24px;box-shadow:0 20px 60px rgba(0,0,0,0.25);border:1px solid rgba(22,163,74,0.1);transform:scale(0.95);transition:transform 0.3s ease-out}
+.booking-modal.open .booking-dialog{transform:scale(1)}
+.form-group{margin-bottom:14px}
+.form-group label{display:block;font-weight:700;margin-bottom:8px;color:var(--accent-2)}
+.input, textarea{width:100%;padding:12px;border:1px solid #e6efe6;border-radius:10px;box-sizing:border-box;font-size:16px;transition:border-color 0.2s}
+.input:focus, textarea:focus{border-color:var(--accent);outline:none;box-shadow:0 0 0 3px rgba(22,163,74,0.1)}
+@keyframes modalFadeIn{from{opacity:0}to{opacity:1}}
+
+/* enhance buttons & cards: more colorful, modern, animated */
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  font-weight:800;
+  border-radius:12px;
+  padding:10px 14px;
+  cursor:pointer;
+  text-decoration:none;
+  transition:transform .16s cubic-bezier(.2,.9,.3,1), box-shadow .16s, opacity .12s;
+}
+
+/* Primary CTA — vivid green gradient with warm accent on hover */
+.btn-primary{
+  background: #fff;
+  color:#000;
+  border:1px solid var(--accent);
+  box-shadow: 0 12px 36px rgba(16,185,129,0.14);
+  transform:translateZ(0);
+}
+.btn-primary:hover{
+  transform:translateY(-4px) scale(1.01);
+  box-shadow: 0 26px 64px rgba(16,185,129,0.18);
+  background: var(--accent);
+  color:#fff;
+}
+
+/* Secondary / outline variant */
+.btn-outline{
+  background: linear-gradient(180deg, rgba(255,255,255,0.92), rgba(250,255,250,0.94));
+  border: 1px solid rgba(11,58,32,0.06);
+  color: #000;
+}
+.btn-outline:hover{
+  transform:translateY(-3px);
+  box-shadow: 0 14px 36px rgba(6,53,35,0.06);
+}
+
+/* small icon helper */
+.btn .icon{
+  display:inline-grid;
+  place-items:center;
+  width:22px; height:22px;
+  background: rgba(255,255,255,0.12);
+  border-radius:6px;
+  font-size:14px;
+}
+
+/* service-card visual upgrade */
+.service-card{
+  background: linear-gradient(180deg,#ffffff,#f7fff7);
+  border-radius:14px;
+  padding:18px;
+  border:1px solid rgba(11,58,32,0.06);
+  box-shadow: 0 12px 30px rgba(8,38,18,0.04);
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  transition: transform .22s cubic-bezier(.2,.9,.3,1), box-shadow .22s;
+  position:relative;
+  overflow:visible;
+}
+
+/* subtle top accent bar */
+.service-card::before{
+  content:'';
+  position:absolute;
+  left:0; right:0; top:0;
+  height:6px;
+  border-top-left-radius:14px;
+  border-top-right-radius:14px;
+  background: linear-gradient(90deg, rgba(22,163,74,0.9), rgba(45,212,191,0.6));
+  transform-origin:left center;
+}
+
+/* hover lift + shadow */
+.service-card:hover{
+  transform: translateY(-10px);
+  box-shadow: 0 28px 70px rgba(8,38,18,0.08);
+}
+
+/* title & description polish */
+.service-title{ font-weight:900; color:var(--accent-2); margin:0; }
+.service-desc{ color: rgba(11,58,32,0.8); margin:0; }
+
+/* actions row */
+.service-actions{ margin-top:auto; display:flex; gap:10px; align-items:center; }
+
+/* responsive: tighten spacing */
+@media (max-width:700px){
+  .service-card{ padding:14px; }
+  .btn{ padding:8px 12px; border-radius:10px; }
+}
+
+/* small screens */
+@media (max-width:700px){
+  .services-grid{grid-template-columns:1fr}
+  .service-top{flex-direction:row}
+}
+
+/* Additional responsive enhancements for better attractiveness */
+@media (max-width:900px){
+  .services-grid{ gap:16px; }
+  .service-card{ padding:16px; }
+}
+
+@media (max-width:600px){
+  .service-card{ padding:12px; }
+  .service-icon{ width:48px; height:48px; }
+  .service-title{ font-size:1.0rem; }
+  .btn{ padding:8px 10px; font-size:14px; }
+}
+
+/* Add subtle animations for better engagement */
+.service-card{
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.service-card:nth-child(odd){
+  animation-delay: 0.1s;
+}
+
+.service-card:nth-child(even){
+  animation-delay: 0.2s;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Enhanced hover effects for better interactivity */
+.service-card:hover .service-icon{
+  transform: scale(1.1);
+  transition: transform 0.3s ease;
+}
+
+.service-card:hover .service-title{
+  color: var(--accent-2-variant);
+  transition: color 0.3s ease;
+}
+
+/* Detail expansion */
+.service-card.expanded .service-details{
+  display: block;
+  margin-top: 12px;
+  padding: 12px;
+  background: rgba(22,163,74,0.05);
+  border-radius: 8px;
+  border-left: 4px solid var(--accent);
+}
+.service-details h4{
+  margin: 0 0 8px 0;
+  color: var(--accent-2);
+  font-weight: 700;
+}
+.service-details ul{
+  margin: 0 0 8px 0;
+  padding-left: 20px;
+}
+.service-details li{
+  margin-bottom: 4px;
+  color: rgba(11,58,32,0.8);
+}
+.service-details p{
+  margin: 8px 0 0 0;
+  color: rgba(11,58,32,0.7);
+  font-size: 14px;
+}

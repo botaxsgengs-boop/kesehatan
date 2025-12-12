@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Kontak Kami — GOHEALTHY</title>
+    <link rel="stylesheet" href="styles.css">    <!-- global (variables, navbar) -->
+    <link rel="stylesheet" href="kontak.css">     <!-- page-specific -->
+</head>
+<body>
+    <header class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="container">
+            <a class="brand" href="home.html">
+                <img src="logo.jpg" alt="GOHEALTHY Logo">
+                <span>GOHEALTHY</span>
+            </a>
+
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="home.html">Beranda</a></li>
+                    <li><a href="informasi-publik.html">Informasi Publik</a></li>
+                    <li><a href="layanan.html">Layanan</a></li>
+                    <li><a href="toko.html">Toko</a></li>
+                    <li><a href="kontak-kami.html" aria-current="page">Kontak Kami</a></li>
+                </ul>
+            </nav>
+
+            <button class="menu-toggle" aria-label="Toggle navigation menu">
+                <span>☰</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="wrap contact-page" style="padding:28px 0;">
+        <h1>Kontak Kami</h1>
+
+        <div class="contact-wrap contact-grid" style="align-items:flex-start;">
+            <div class="contact-card">
+                <h3>Informasi</h3>
+                <p><span class="contact-icon">📍</span> Jl. Radio palasari, Kabupaten Bandung<br><span class="contact-icon">📞</span> Tel: (021) 123-4567<br><span class="contact-icon">✉️</span> Email: info@gohealthy.local</p>
+
+                <div class="map-placeholder" id="map-placeholder" aria-hidden="false">
+                  <!-- Responsive Google Maps embed — ganti query jika lokasi berbeda -->
+                  <div class="map-meta" style="margin-bottom:10px;font-weight:700;color:var(--accent-2);">
+                    Lokasi Kami
+                  </div>
+                  <div class="map-embed" id="map-embed">
+                    <!-- lazy-load iframe: data-src ke lokasi SMK Telkom Bandung (Kabupaten Bandung) -->
+                    <iframe
+                      id="map-iframe"
+                      data-src="https://www.google.com/maps?q=SMK+Telkom+Bandung+Kabupaten+Bandung&output=embed"
+                      loading="lazy"
+                      referrerpolicy="no-referrer-when-downgrade"
+                      aria-label="Peta lokasi SMK Telkom Bandung"></iframe>
+                  </div>
+
+                  <p style="margin-top:12px;">
+                    <button id="open-map" class="btn btn-outline">Buka Google Maps</button>
+                    <a href="https://www.google.com/maps?q=SMK+Telkom+Bandung+Kabupaten+Bandung" target="_blank" rel="noopener" class="btn btn-outline">Lihat rute</a>
+                  </p>
+                </div>
+            </div>
+
+            <form id="contact-form" class="contact-form" action="#" method="post" aria-label="Form kontak">
+                <div class="form-group">
+                    <label for="contact-name">Nama</label>
+                    <input id="contact-name" class="input" type="text" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="contact-email">Email</label>
+                    <input id="contact-email" class="input" type="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="contact-message">Pesan</label>
+                    <textarea id="contact-message" class="input" name="message" rows="6" required></textarea>
+                </div>
+                <div class="form-actions">
+                    <button class="btn btn-send" type="submit">Kirim Pesan</button>
+                    <button class="btn btn-reset" type="reset">Reset</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <div>© 2025 GOHEALTHY</div>
+            <div>Hubungi kami untuk pertanyaan dan bantuan</div>
+        </div>
+    </footer>
+
+    <!-- toast container -->
+    <div id="gh-toast" aria-live="polite" class="gh-toast" hidden></div>
+
+    <script src="kontak.js"></script>
+</body>
+</html>

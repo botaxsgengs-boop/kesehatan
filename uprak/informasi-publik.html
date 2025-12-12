@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Informasi Publik — GOHEALTHY</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="informasi.css">
+</head>
+<body>
+  <header class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a class="brand" href="home.html">
+        <img src="logo.jpg" alt="GOHEALTHY logo" width="48" height="48" />
+        <span>GOHEALTHY</span>
+      </a>
+
+      <button id="menu-toggle" aria-controls="nav-list" aria-expanded="false" class="menu-toggle" aria-label="Buka menu">☰</button>
+
+      <nav id="nav-list" class="nav-menu" role="navigation">
+        <ul>
+          <li><a href="home.html">Beranda</a></li>
+          <li><a href="informasi-publik.html" aria-current="page">Informasi Publik</a></li>
+          <li><a href="layanan.html">Layanan</a></li>
+          <li><a href="toko.html">Toko</a></li>
+          <li><a href="kontak-kami.html">Kontak Kami</a></li>
+        </ul>
+      </nav>
+
+      <div id="auth-area" class="auth-area" aria-live="polite">
+        <button id="auth-open" class="btn btn-primary" aria-label="Buka modal login">Masuk</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section" aria-label="Informasi Publik Hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="subtle-badge">Informasi Terpercaya</div>
+        <h1>Informasi Publik GOHEALTHY</h1>
+        <p>Temukan artikel kesehatan terbaru, panduan vaksinasi, tips pencegahan penyakit, dan informasi penting lainnya untuk menjaga kesehatan keluarga Anda.</p>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-icon">📄</span>
+            <span class="stat-number">50+</span>
+            <span class="stat-label">Artikel</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-icon">🏷️</span>
+            <span class="stat-number">6</span>
+            <span class="stat-label">Kategori</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-icon">⏰</span>
+            <span class="stat-number">24/7</span>
+            <span class="stat-label">Update</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="wrap" style="padding:28px 0;">
+    <!-- controls -->
+    <div class="info-controls">
+      <input id="info-search" type="search" placeholder="Cari artikel, topik, atau kata kunci..." />
+      <div class="category-filters" role="tablist">
+        <button class="filter-btn active" data-category="all" aria-pressed="true">Semua</button>
+        <button class="filter-btn" data-category="vaksin" aria-pressed="false">Vaksinasi</button>
+        <button class="filter-btn" data-category="pencegahan" aria-pressed="false">Pencegahan</button>
+        <button class="filter-btn" data-category="statistik" aria-pressed="false">Statistik</button>
+        <button class="filter-btn" data-category="tips" aria-pressed="false">Tips</button>
+        <button class="filter-btn" data-category="kebijakan" aria-pressed="false">Kebijakan</button>
+      </div>
+    </div>
+
+    <!-- artikel (ringkasan + full hidden content) -->
+    <section class="article-list" aria-labelledby="list-title">
+      <article class="info-card" data-category="vaksin">
+        <div class="card-header">
+          <span class="category-icon">💉</span>
+          <span class="category-label">Vaksinasi</span>
+        </div>
+        <h3>Panduan Vaksinasi 2025: Jadwal & Lokasi</h3>
+        <p>Ringkasan jadwal vaksinasi untuk anak dan dewasa termasuk persyaratan pendaftaran.</p>
+        <div class="info-meta">Dipublikasikan: 5 Jan 2025</div>
+        <div class="card-actions"><button class="read-more">Baca selengkapnya →</button></div>
+
+        <div class="full-content" hidden>
+          <h4>Detail Panduan Vaksinasi 2025</h4>
+          <p>Vaksinasi rutin anak dilaksanakan setiap Senin dan Rabu di Puskesmas setempat. Bawa kartu imunisasi dan KTP/orangtua.
+          Untuk dewasa, vaksin influenza dan booster tersedia pada jadwal tertentu — cek pusat layanan kami untuk booking.</p>
+          <p>Lokasi dan jadwal dapat berubah; silakan periksa pembaruan di website atau hubungi nomor layanan.</p>
+          <h5>Jadwal Vaksinasi Anak</h5>
+          <ul>
+            <li><strong>Usia 0-1 tahun:</strong> BCG, Hepatitis B, Polio, DPT, Hib, Rotavirus, Pneumokokus</li>
+            <li><strong>Usia 1-2 tahun:</strong> MMR, Varisela, Hepatitis A</li>
+            <li><strong>Usia 5-6 tahun:</strong> DTaP, IPV, MMR kedua</li>
+          </ul>
+          <p>Untuk informasi lebih lanjut, hubungi hotline vaksinasi kami di 0800-123-4567.</p>
+        </div>
+      </article>
+
+      <article class="info-card" data-category="pencegahan">
+        <div class="card-header">
+          <span class="category-icon">🛡️</span>
+          <span class="category-label">Pencegahan</span>
+        </div>
+        <h3>Panduan Pencegahan Flu Musim</h3>
+        <p>Langkah sederhana untuk mengurangi risiko penularan flu di lingkungan keluarga.</p>
+        <div class="info-meta">Dipublikasikan: 20 Feb 2025</div>
+        <div class="card-actions"><button class="read-more">Baca selengkapnya →</button></div>
+
+        <div class="full-content" hidden>
+          <h4>Panduan Lengkap Pencegahan Flu Musim</h4>
+          <p>Flu musim merupakan penyakit pernapasan yang mudah menular, terutama pada musim hujan dan perubahan cuaca. Pencegahan yang tepat dapat mengurangi risiko penularan hingga 80%. Berikut adalah langkah-langkah pencegahan komprehensif:</p>
+          <h5>Kebersihan Pribadi</h5>
+          <ul>
+            <li><strong>Cuci Tangan Rutin:</strong> Cuci tangan dengan sabun dan air mengalir selama minimal 20 detik, terutama setelah batuk/bersin, sebelum makan, dan setelah menggunakan toilet.</li>
+            <li><strong>Gunakan Hand Sanitizer:</strong> Jika tidak ada air dan sabun, gunakan hand sanitizer dengan kandungan alkohol minimal 60%.</li>
+            <li><strong>Hindari Menyentuh Wajah:</strong> Jangan menyentuh mata, hidung, dan mulut dengan tangan yang belum dicuci.</li>
+            <li><strong>Etika Batuk/Bersin:</strong> Tutupi mulut dan hidung dengan lengan dalam atau tissue saat batuk/bersin, lalu buang tissue ke tempat sampah.</li>
+          </ul>
+          <h5>Perlindungan Diri</h5>
+          <ul>
+            <li><strong>Gunakan Masker:</strong> Pakai masker medis atau N95 saat berada di kerumunan atau jika ada gejala flu. Ganti masker setiap 4-6 jam.</li>
+            <li><strong>Jaga Jarak Aman:</strong> Tetap berjarak minimal 1 meter dari orang yang sedang batuk atau bersin.</li>
+            <li><strong>Hindari Kerumunan:</strong> Kurangi kunjungan ke tempat ramai saat musim flu sedang tinggi.</li>
+            <li><strong>Ventilasi Ruangan:</strong> Pastikan ruangan memiliki sirkulasi udara yang baik, buka jendela untuk pertukaran udara.</li>
+          </ul>
+          <h5>Kesehatan Tubuh</h5>
+          <ul>
+            <li><strong>Vaksinasi Influenza:</strong> Lakukan vaksinasi flu tahunan, terutama untuk lansia, ibu hamil, anak-anak, dan penderita penyakit kronis.</li>
+            <li><strong>Gaya Hidup Sehat:</strong> Konsumsi makanan bergizi, olahraga teratur, istirahat cukup, dan hindari stres.</li>
+            <li><strong>Imunitas Tubuh:</strong> Konsumsi vitamin C, zinc, dan probiotik untuk meningkatkan daya tahan tubuh.</li>
+            <li><strong>Hidrasi:</strong> Minum air putih minimal 8 gelas per hari untuk menjaga kelembaban saluran pernapasan.</li>
+          </ul>
+          <h5>Pencegahan di Lingkungan Keluarga</h5>
+          <ul>
+            <li><strong>Bersihkan Permukaan:</strong> Rutin membersihkan gagang pintu, meja, dan benda yang sering disentuh dengan disinfektan.</li>
+            <li><strong>Cuci Pakaian:</strong> Cuci pakaian, handuk, dan sprei secara teratur dengan air panas.</li>
+            <li><strong>Isolasi Sakit:</strong> Jika ada anggota keluarga yang sakit, pisahkan dari yang sehat dan gunakan kamar terpisah jika memungkinkan.</li>
+            <li><strong>Pantau Gejala:</strong> Awasi gejala seperti demam, batuk, pilek, sakit tenggorokan, dan kelelahan.</li>
+          </ul>
+          <p>Jika mengalami gejala flu seperti demam tinggi (>38°C), batuk berdahak, sesak napas, atau gejala berlangsung lebih dari 3 hari, segera konsultasikan ke dokter atau fasilitas kesehatan terdekat. GOHEALTHY menyediakan layanan telemedicine untuk konsultasi awal.</p>
+        </div>
+      </article>
+
+      <article class="info-card" data-category="statistik">
+        <div class="card-header">
+          <span class="category-icon">📊</span>
+          <span class="category-label">Statistik</span>
+        </div>
+        <h3>Statistik Pelayanan Mingguan — Ringkasan</h3>
+        <p>Ringkasan kunjungan dan capaian layanan minggu ini.</p>
+        <div class="info-meta">Dipublikasikan: 1 Mar 2025</div>
+        <div class="card-actions"><button class="read-more">Baca selengkapnya →</button></div>
+
+        <div class="full-content" hidden>
+          <h4>Statistik Pelayanan Mingguan Lengkap</h4>
+          <p>Data pelayanan kesehatan minggu ini menunjukkan peningkatan efisiensi layanan kami. Berikut adalah ringkasan detail:</p>
+          <h5>Data Kunjungan</h5>
+          <ul>
+            <li><strong>Rawat Jalan:</strong> 1.250 kunjungan (peningkatan 12% dari minggu lalu)</li>
+            <li><strong>Konsultasi Online:</strong> 230 sesi (peningkatan 18%)</li>
+            <li><strong>Pemeriksaan Laboratorium:</strong> 480 tes (peningkatan 5%)</li>
+            <li><strong>Rawat Inap:</strong> 85 pasien (stabil)</li>
+          </ul>
+          <h5>Indikator Kinerja</h5>
+          <ul>
+            <li><strong>Rata-rata Waktu Tunggu:</strong> Menurun 8% menjadi 15 menit</li>
+            <li><strong>Tingkat Kepuasan Pasien:</strong> 94% (peningkatan 2%)</li>
+            <li><strong>Pemanfaatan Layanan Digital:</strong> 28% dari total kunjungan</li>
+          </ul>
+          <p>Untuk laporan lengkap dalam format PDF, kunjungi halaman laporan di website kami atau hubungi bagian statistik di 0800-987-6543.</p>
+        </div>
+      </article>
+
+      <article class="info-card" data-category="kebijakan">
+        <div class="card-header">
+          <span class="category-icon">📋</span>
+          <span class="category-label">Kebijakan</span>
+        </div>
+        <h3>Perubahan Jam Operasional Laboratorium</h3>
+        <p>Pengumuman perubahan jadwal layanan laboratorium untuk efisiensi proses.</p>
+        <div class="info-meta">Dipublikasikan: 8 Mar 2025</div>
+        <div class="card-actions"><button class="read-more">Baca selengkapnya →</button></div>
+
+        <div class="full-content" hidden>
+          <h4>Detail Lengkap Perubahan Jam Operasional Laboratorium</h4>
+          <p>Sebagai bagian dari upaya meningkatkan efisiensi dan kualitas layanan, kami melakukan penyesuaian jam operasional laboratorium mulai tanggal 15 Maret 2025. Berikut adalah informasi lengkap:</p>
+          <h5>Jadwal Operasional Baru</h5>
+          <ul>
+            <li><strong>Senin - Jumat:</strong> 07:30 - 16:00 WIB</li>
+            <li><strong>Sabtu:</strong> 08:00 - 12:00 WIB (khusus pemeriksaan darurat)</li>
+            <li><strong>Minggu & Hari Libur:</strong> Tutup</li>
+          </ul>
+          <h5>Perubahan Layanan</h5>
+          <ul>
+            <li><strong>Layanan Sampling Pagi (07:30-10:00):</strong> Difokuskan untuk pemeriksaan cepat seperti darah rutin, gula darah, dan kolesterol.</li>
+            <li><strong>Layanan Sampling Siang (10:00-16:00):</strong> Untuk pemeriksaan spesialis seperti kultur, biopsi, dan tes hormon.</li>
+            <li><strong>Layanan Hasil:</strong> Hasil pemeriksaan rutin dapat diambil mulai pukul 14:00, sedangkan hasil spesialis memerlukan waktu 2-3 hari kerja.</li>
+          </ul>
+          <h5>Rekomendasi untuk Pasien</h5>
+          <ul>
+            <li>Pasien rawat jalan sangat disarankan membuat janji temu melalui aplikasi atau telepon untuk menghindari antrean panjang.</li>
+            <li>Bawa kartu identitas dan kartu berobat saat datang.</li>
+            <li>Datang 15 menit sebelum jadwal untuk proses registrasi.</li>
+            <li>Puasa minimal 8-12 jam untuk pemeriksaan darah rutin.</li>
+          </ul>
+          <p>Untuk informasi lebih lanjut atau membuat janji, hubungi layanan pelanggan kami di 0800-456-7890 atau kunjungi website resmi GOHEALTHY.</p>
+        </div>
+      </article>
+
+      <article class="info-card" data-category="tips">
+        <div class="card-header">
+          <span class="category-icon">💡</span>
+          <span class="category-label">Tips</span>
+        </div>
+        <h3>Cara Menjaga Imunitas Anak di Sekolah</h3>
+        <p>Praktik harian mudah untuk membantu anak tetap sehat selama aktif di sekolah.</p>
+        <div class="info-meta">Dipublikasikan: 14 Mar 2025</div>
+        <div class="card-actions"><button class="read-more">Baca selengkapnya →</button></div>
+
+        <div class="full-content" hidden>
+          <h4>Panduan Lengkap Menjaga Imunitas Anak di Sekolah</h4>
+          <p>Menjaga imunitas anak di lingkungan sekolah sangat penting untuk mencegah penyakit dan menjaga kesehatan secara keseluruhan. Berikut adalah panduan komprehensif untuk orang tua:</p>
+          <h5>Rutinitas Harian yang Sehat</h5>
+          <ul>
+            <li><strong>Tidur Cukup:</strong> Pastikan anak tidur 9-11 jam per malam untuk anak usia sekolah. Tidur yang cukup membantu sistem kekebalan tubuh berfungsi optimal.</li>
+            <li><strong>Makanan Bergizi:</strong> Sajikan sarapan seimbang dengan protein, karbohidrat kompleks, buah, dan sayuran. Hindari makanan cepat saji dan minuman manis berlebih.</li>
+            <li><strong>Olahraga Teratur:</strong> Dorong anak beraktivitas fisik minimal 60 menit per hari, seperti bermain di luar atau olahraga ringan.</li>
+            <li><strong>Hidrasi yang Baik:</strong> Anak harus minum air putih minimal 6-8 gelas per hari. Sediakan botol minum pribadi yang mudah dibawa ke sekolah.</li>
+          </ul>
+          <h5>Kebersihan dan Pencegahan Penyakit</h5>
+          <ul>
+            <li><strong>Etika Batuk dan Bersin:</strong> Ajarkan anak menutup mulut dengan lengan dalam saat batuk atau bersin, bukan dengan tangan.</li>
+            <li><strong>Cuci Tangan Rutin:</strong> Pastikan anak mencuci tangan sebelum makan, setelah dari toilet, dan setelah bermain di luar.</li>
+            <li><strong>Kebersihan Pribadi:</strong> Mandi teratur, ganti pakaian setiap hari, dan jaga kebersihan kuku dan rambut.</li>
+            <li><strong>Vaksinasi Lengkap:</strong> Pastikan semua vaksinasi rutin anak telah dilakukan sesuai jadwal, termasuk vaksin flu tahunan.</li>
+          </ul>
+          <h5>Persiapan untuk Sekolah</h5>
+          <ul>
+            <li><strong>Perlengkapan Sekolah:</strong> Sediakan tissue, hand sanitizer, masker cadangan, dan pakaian ganti di tas sekolah.</li>
+            <li><strong>Pemantauan Gejala:</strong> Perhatikan tanda-tanda awal sakit seperti demam, batuk, atau kelelahan. Jika ada gejala, segera istirahatkan anak di rumah.</li>
+            <li><strong>Komunikasi dengan Sekolah:</strong> Diskusikan dengan guru tentang kebijakan kesehatan sekolah dan bagaimana mendukung kesehatan anak.</li>
+            <li><strong>Rutinitas Sebelum Tidur:</strong> Buat rutinitas santai sebelum tidur, seperti membaca buku atau mandi hangat, untuk memastikan anak tidur berkualitas.</li>
+          </ul>
+          <h5>Nutrisi Pendukung Imunitas</h5>
+          <ul>
+            <li><strong>Vitamin C:</strong> Jeruk, stroberi, kiwi, dan paprika merah kaya vitamin C yang meningkatkan imunitas.</li>
+            <li><strong>Zinc:</strong> Daging, kacang-kacangan, dan biji-bijian mengandung zinc yang penting untuk fungsi kekebalan tubuh.</li>
+            <li><strong>Probiotik:</strong> Yogurt, kefir, dan makanan fermentasi membantu menjaga keseimbangan bakteri baik di usus.</li>
+            <li><strong>Antioksidan:</strong> Buah-buahan berwarna seperti blueberry dan sayuran hijau membantu melawan radikal bebas.</li>
+          </ul>
+          <p>Jika anak sering sakit atau memiliki kondisi kesehatan khusus, konsultasikan dengan dokter anak untuk mendapatkan saran yang lebih spesifik. GOHEALTHY menyediakan layanan konsultasi kesehatan anak untuk membantu orang tua menjaga kesehatan keluarga.</p>
+        </div>
+      </article>
+
+      <article class="info-card" data-category="vaksin">
+        <div class="card-header">
+          <span class="category-icon">💉</span>
+          <span class="category-label">Vaksinasi</span>
+        </div>
+        <h3>Vaksinasi Booster: Siapa yang Perlu?</h3>
+        <p>Informasi rekomendasi booster untuk kelompok rentan dan alasan medis.</p>
+        <div class="info-meta">Dipublikasikan: 22 Mar 2025</div>
+        <div class="card-actions"><button class="read-more">Baca selengkapnya →</button></div>
+
+        <div class="full-content" hidden>
+          <h4>Rekomendasi Lengkap Vaksinasi Booster</h4>
+          <p>Vaksinasi booster merupakan dosis tambahan vaksin COVID-19 yang diberikan untuk mempertahankan kekebalan tubuh terhadap virus. Berikut adalah panduan lengkap mengenai siapa yang perlu mendapatkan booster:</p>
+          <h5>Kelompok Prioritas Tinggi</h5>
+          <ul>
+            <li><strong>Lansia (60 tahun ke atas):</strong> Kekebalan tubuh menurun seiring bertambahnya usia, sehingga booster sangat penting untuk melindungi dari infeksi berat.</li>
+            <li><strong>Petugas Layanan Kesehatan:</strong> Dokter, perawat, dan tenaga medis lainnya yang berisiko tinggi terpapar virus.</li>
+            <li><strong>Penderita Kondisi Medis:</strong> Orang dengan diabetes, jantung, paru-paru kronis, kanker, atau gangguan kekebalan tubuh.</li>
+            <li><strong>Ibu Hamil dan Menyusui:</strong> Untuk melindungi ibu dan bayi dari risiko infeksi.</li>
+          </ul>
+          <h5>Kelompok Prioritas Menengah</h5>
+          <ul>
+            <li><strong>Usia 18-59 tahun:</strong> Terutama yang memiliki interaksi tinggi dengan masyarakat atau bekerja di tempat umum.</li>
+            <li><strong>Tenaga Pendidik:</strong> Guru dan staf sekolah yang berinteraksi dengan siswa.</li>
+            <li><strong>Tenaga Transportasi:</strong> Supir, kondektur, dan petugas bandara/pelabuhan.</li>
+          </ul>
+          <h5>Jadwal Booster</h5>
+          <ul>
+            <li><strong>Dosis Pertama:</strong> 3 bulan setelah vaksinasi lengkap</li>
+            <li><strong>Dosis Kedua:</strong> 6 bulan setelah dosis booster pertama (untuk kelompok risiko tinggi)</li>
+            <li><strong>Booster Musiman:</strong> Setiap tahun sebelum musim flu, terutama untuk lansia</li>
+          </ul>
+          <h5>Persiapan Sebelum Vaksinasi</h5>
+          <ul>
+            <li>Konsultasikan riwayat kesehatan dengan dokter</li>
+            <li>Bawa kartu vaksinasi dan identitas</li>
+            <li>Pakai pakaian longgar untuk kemudahan akses lengan</li>
+            <li>Istirahat cukup dan makan teratur</li>
+          </ul>
+          <p>Untuk mendapatkan rekomendasi booster yang tepat sesuai kondisi kesehatan Anda, silakan konsultasikan dengan dokter kami di klinik GOHEALTHY terdekat atau hubungi hotline vaksinasi di 0800-123-4567.</p>
+        </div>
+      </article>
+    </section>
+
+    <div style="text-align:center;margin-top:18px;">
+      <button id="load-more" class="btn btn-outline">Muat lebih banyak</button>
+    </div>
+  </main>
+
+  <!-- modal untuk baca selengkapnya -->
+  <div class="ip-modal" role="dialog" aria-hidden="true">
+    <div class="dialog" role="document" aria-live="polite"></div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>© 2025 GOHEALTHY</div>
+      <div>Informasi untuk publik tentang layanan dan kesehatan</div>
+    </div>
+  </footer>
+
+  <script src="slider.js"></script>
+  <script src="auth.js"></script>
+  <script src="gamify.js"></script>
+  <script src="informasi.js"></script>
+</body>
+</html>

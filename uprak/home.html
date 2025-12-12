@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GOHEALTHY</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a class="brand" href="home.html">
+        <img src="logo.jpg" alt="GOHEALTHY logo" width="48" height="48" />
+        <span>GOHEALTHY</span>
+      </a>
+
+      <button id="menu-toggle" aria-controls="nav-list" aria-expanded="false" class="menu-toggle" aria-label="Buka menu">☰</button>
+
+      <nav id="nav-list" class="nav-menu" role="navigation">
+        <ul>
+          <li><a href="home.html" aria-current="page">Beranda</a></li>
+          <li><a href="informasi-publik.html">Informasi Publik</a></li>
+          <li><a href="layanan.html">Layanan</a></li>
+          <li><a href="toko.html">Toko</a></li>
+          <li><a href="kontak-kami.html">Kontak Kami</a></li>
+        </ul>
+      </nav>
+
+      <div id="auth-area" class="auth-area" aria-live="polite">
+        <button id="auth-open" class="btn btn-primary" aria-label="Buka modal login">Masuk</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Slider -->
+    <section class="slider" aria-label="Hero slider" role="region">
+      <div class="slides" role="list">
+        <article class="slide" role="listitem" aria-hidden="false">
+          <picture>
+            <source type="image/webp" srcset="images/hero-1.webp">
+            <img class="slide-image" src="images/hero-1.png" alt="Dokter konsultasi dengan pasien" loading="lazy" width="1600" height="900">
+          </picture>
+          <div class="caption">
+            <div class="subtle-badge">Pelayanan Unggulan</div>
+            <h2>Perawatan Keluarga, Lebih Dekat</h2>
+            <p>Konsultasi dan perawatan profesional untuk keluarga Anda—mudah dan aman.</p>
+            <a class="btn btn-primary" href="layanan.html">Jelajahi Layanan</a>
+          </div>
+        </article>
+
+        <article class="slide" role="listitem" aria-hidden="true">
+          <picture>
+            <source type="image/webp" srcset="images/hero-2.webp">
+            <img class="slide-image" src="images/hero-2.png" alt="Ilustrasi artikel kesehatan" loading="lazy" width="1600" height="900">
+          </picture>
+          <div class="caption">
+            <div class="subtle-badge">Informasi Terbaru</div>
+            <h2>Update Kesehatan & Panduan</h2>
+            <p>Tips, artikel, dan panduan kesehatan terpercaya untuk keluarga.</p>
+            <a class="btn btn-primary" href="informasi-publik.html">Baca Artikel</a>
+          </div>
+        </article>
+
+        <article class="slide" role="listitem" aria-hidden="true">
+          <picture>
+            <source type="image/webp" srcset="images/hero-3.webp">
+            <img class="slide-image" src="images/hero-3.png" alt="Suplemen kesehatan dikemas rapi" loading="lazy" width="1600" height="900">
+          </picture>
+          <div class="caption">
+            <div class="subtle-badge">Belanja Aman</div>
+            <h2>Obat & Suplemen Terpercaya</h2>
+            <p>Produk berkualitas, yang Anda butuhkan—dikirim cepat dan aman.</p>
+            <a class="btn btn-primary" href="toko.html">Kunjungi Toko</a>
+          </div>
+        </article>
+      </div>
+
+      <button class="slider-btn prev" aria-label="Sebelumnya">&lsaquo;</button>
+      <button class="slider-btn next" aria-label="Berikutnya">&rsaquo;</button>
+
+      <div class="dots" role="tablist" aria-label="Slide pagination">
+        <button class="dot" data-index="0" aria-label="Slide 1" aria-pressed="true"></button>
+        <button class="dot" data-index="1" aria-label="Slide 2" aria-pressed="false"></button>
+        <button class="dot" data-index="2" aria-label="Slide 3" aria-pressed="false"></button>
+      </div>
+
+      <div class="slider-progress" aria-hidden="true"><div class="fill"></div></div>
+      <div id="slider-announcer" class="sr-only" aria-live="polite"></div>
+    </section>
+
+    <!-- Services -->
+    <section class="wrap" aria-labelledby="services-title">
+      <h2 id="services-title">Layanan Unggulan</h2>
+      <div class="features">
+        <article class="feature-card">
+          <div class="feature-icon">🩺</div>
+          <div>
+            <h3>Konsultasi Online</h3>
+            <p>Konsultasi cepat via chat atau video bersama dokter profesional berpengalaman.</p>
+          </div>
+          <a class="btn btn-primary" href="#consultation">Buat Janji</a>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">📦</div>
+          <div>
+            <h3>Obat & Suplemen</h3>
+            <p>Produk terpercaya dengan jaminan kualitas, pengiriman cepat dan aman.</p>
+          </div>
+          <a class="btn btn-primary" href="toko.html">Belanja Sekarang</a>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">❤️</div>
+          <div>
+            <h3>Program Kesehatan</h3>
+            <p>Program pencegahan, pemulihan, dan edukasi kesehatan untuk keluarga.</p>
+          </div>
+          <a class="btn btn-primary" href="layanan.html">Pelajari Lebih</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Kuis & Lencana -->
+    <section class="wrap" aria-labelledby="gamify-title">
+      <h2 id="gamify-title">Kuis & Dapatkan Poin</h2>
+      <div class="gamify-grid">
+        <!-- Stats Card -->
+        <div class="gamify-stats">
+          <!-- Points -->
+          <div class="points-display">
+            <span class="points-label">Total Poin</span>
+            <p class="points-value" id="gh-points">0</p>
+          </div>
+
+          <!-- Level -->
+          <div class="level-display">
+            <span class="level-label">Level Saat Ini</span>
+            <span class="level-badge" id="gh-level">Level 1</span>
+          </div>
+
+          <!-- Progress Bar -->
+          <div class="progress-section">
+            <div class="progress-label">
+              <span>Progres ke Level Berikutnya</span>
+              <span class="progress-percent" id="gh-progress-pct">0%</span>
+            </div>
+            <div class="progress">
+              <div id="gh-xp" class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+            </div>
+          </div>
+
+          <!-- Badges -->
+          <div class="badges-section">
+            <label class="badges-label">Lencana Anda</label>
+            <div id="gh-badges">
+              <span class="badge-item starter">🌟 Starter</span>
+            </div>
+          </div>
+
+          <!-- CTA -->
+          <div class="quiz-cta">
+            <button id="gh-open-quiz" class="btn btn-primary">🎯 Mulai Kuis Sekarang</button>
+          </div>
+        </div>
+
+        <!-- Info Card -->
+        <div class="gamify-info">
+          <h3>🎮 Ikuti Kuis, Dapatkan Poin</h3>
+          <p>Jawab pertanyaan kesehatan dengan benar dan kumpulkan poin untuk naik level, membuka lencana eksklusif, dan dapatkan reward menarik!</p>
+          
+          <div class="gamify-rules">
+            <strong style="color: var(--green-2);">Cara Bermain:</strong>
+            <ul class="muted" style="margin:8px 0 0; padding-left:0;">
+              <li>Klik tombol "Mulai Kuis Sekarang" di samping</li>
+              <li>Jawab pertanyaan kesehatan dengan benar</li>
+              <li>Dapatkan <strong>+10 poin</strong> untuk jawaban benar</li>
+              <li>Kumpulkan <strong>100 poin</strong> untuk naik 1 level</li>
+              <li>Buka lencana baru saat mencapai milestone</li>
+              <li>Tukarkan poin Anda untuk reward eksklusif</li>
+            </ul>
+          </div>
+
+          <div class="gamify-tip">
+            <strong>Tip:</strong> Cek halaman profil Anda untuk melihat kemajuan, lencana yang diperoleh, dan reward yang tersedia! 
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quiz Modal -->
+    <div id="gh-quiz-modal" class="gh-modal" aria-hidden="true" role="dialog" aria-modal="true">
+      <div class="gh-modal-box">
+        <header class="gh-modal-header">
+          <h3 id="gh-quiz-title">Kuis Singkat</h3>
+          <button id="gh-quiz-close" class="btn btn-outline" aria-label="Tutup">✕</button>
+        </header>
+        <div class="gh-modal-body">
+          <div id="gh-quiz-question" style="font-weight:700; margin-bottom:14px; color:var(--text);">Memuat pertanyaan...</div>
+          <ul id="gh-quiz-options" style="list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:8px;"></ul>
+          <div id="gh-quiz-feedback" style="margin-top:12px; padding:10px; border-radius:8px; display:none;" aria-live="polite"></div>
+        </div>
+        <footer class="gh-modal-footer">
+          <button id="gh-quiz-submit" class="btn btn-primary" disabled>Jawab</button>
+          <button id="gh-quiz-skip" class="btn btn-outline">Lewati</button>
+        </footer>
+      </div>
+    </div>
+
+    <!-- Konsultasi Online Section -->
+    <section id="consultation" class="wrap consultation-section" aria-labelledby="consultation-title">
+      <h2 id="consultation-title">Konsultasi Online Sekarang</h2>
+      <p class="consultation-subtitle">Hubungi dokter profesional kami untuk mendapatkan konsultasi kesehatan terbaik.</p>
+
+      <div class="consultation-container">
+        <!-- Form Card -->
+        <div class="consultation-card">
+          <form id="consultation-form" class="consult-form">
+            <div class="input-group">
+              <span class="input-icon">👤</span>
+              <input id="c-name" name="name" type="text" placeholder="Nama lengkap" required />
+            </div>
+
+            <div class="input-group">
+              <span class="input-icon">📱</span>
+              <input id="c-phone" name="phone" type="tel" placeholder="Nomor HP" />
+            </div>
+
+            <div class="input-group">
+              <span class="input-icon">✉️</span>
+              <input id="c-email" name="email" type="email" placeholder="Email" />
+            </div>
+
+            <div class="input-group">
+              <span class="input-icon">🩺</span>
+              <select id="c-type" name="type" required>
+                <option value="">Pilih jenis konsultasi</option>
+                <option value="konsultasi_umum">Konsultasi Umum</option>
+                <option value="konsultasi_obat">Konsultasi Obat</option>
+                <option value="konsultasi_gizi">Konsultasi Gizi</option>
+                <option value="lainnya">Lainnya</option>
+              </select>
+            </div>
+
+            <div class="input-group">
+              <span class="input-icon">💬</span>
+              <textarea id="c-message" name="message" rows="4" placeholder="Jelaskan keluhan atau pertanyaan Anda..." required></textarea>
+            </div>
+
+            <div class="input-group">
+              <span class="input-icon">📆</span>
+              <input id="c-date" name="preferred" type="datetime-local" />
+            </div>
+
+            <div id="c-error" class="auth-error" role="status" aria-live="polite"></div>
+
+            <div class="form-actions">
+              <button id="c-whatsapp" type="button" class="btn btn-primary">💬 Chat WhatsApp</button>
+              <button id="c-reset" type="button" class="btn btn-outline">Bersihkan</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Info Sidebar -->
+        <aside class="consultation-sidebar">
+          <div class="consultation-info-box">
+            <h3 style="margin-top:0; font-size:1.1rem; color:var(--green-2);">📞 Hubungi Langsung</h3>
+            <p class="muted" style="font-size:14px;">Atau gunakan formulir di samping untuk mengirim pertanyaan.</p>
+            <a href="tel:+6287856618418" class="btn btn-primary" style="width:100%; margin-bottom:10px;">📞 0878-5661-8418</a>
+          </div>
+
+          <div class="consultation-benefits">
+            <h4 style="font-size:0.95rem; color:var(--text); margin-bottom:12px;">✨ Keuntungan Konsultasi:</h4>
+            <ul style="list-style:none; margin:0; padding:0; font-size:13px; color:var(--muted);">
+              <li style="margin-bottom:8px;">✓ Jawaban dari dokter profesional</li>
+              <li style="margin-bottom:8px;">✓ Tanggapan cepat dalam 24 jam</li>
+              <li style="margin-bottom:8px;">✓ Privasi dan keamanan terjamin</li>
+              <li style="margin-bottom:8px;">✓ Dapat dihubungi via chat atau video</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="wrap footer-inner">
+      <div>© 2025 GOHEALTHY</div>
+      <div><a href="kontak-kami.html">Kontak Kami</a> • <a href="layanan.html">Layanan</a></div>
+    </div>
+  </footer>
+
+  <!-- Auth Modal -->
+  <div id="auth-modal" class="auth-modal" aria-hidden="true">
+    <div class="auth-box">
+      <header class="auth-header auth-header--fancy">
+        <div class="auth-avatar" aria-hidden="true">GH</div>
+        <div>
+          <h3 id="auth-modal-title">Masuk ke GOHEALTHY</h3>
+          <div class="auth-sub">Akses fitur personal dan ikuti kuis edukatif.</div>
+        </div>
+        <button id="auth-close" class="btn btn-outline" aria-label="Tutup">✕</button>
+      </header>
+
+      <div class="auth-body">
+        <form id="auth-login-form" class="auth-form" autocomplete="on" novalidate>
+          <div class="input-group">
+            <span class="input-icon">📧</span>
+            <input id="login-username" name="username" type="text" placeholder="Email atau username" inputmode="email" required />
+          </div>
+
+          <div class="input-group">
+            <span class="input-icon">🔒</span>
+            <input id="login-password" name="password" type="password" placeholder="Kata sandi" required minlength="6" />
+          </div>
+
+          <div id="login-error" class="auth-error" aria-live="polite"></div>
+
+          <div style="display:flex; gap:8px; margin-top:12px; justify-content:flex-end;">
+            <button type="submit" class="btn btn-primary">Masuk</button>
+            <button type="button" id="switch-to-register" class="btn btn-outline">Daftar</button>
+          </div>
+        </form>
+
+        <form id="auth-register-form" class="auth-form" style="display:none" autocomplete="on" novalidate>
+          <div class="input-group">
+            <span class="input-icon">📧</span>
+            <input id="reg-username" name="username" type="text" placeholder="Email atau username" required />
+          </div>
+
+          <div class="input-group">
+            <span class="input-icon">🔒</span>
+            <input id="reg-password" name="password" type="password" placeholder="Password" required minlength="6" />
+          </div>
+
+          <div class="input-group">
+            <span class="input-icon">✓</span>
+            <input id="reg-password-confirm" name="passwordConfirm" type="password" placeholder="Konfirmasi password" required minlength="6" />
+          </div>
+
+          <div id="reg-error" class="auth-error"></div>
+
+          <div style="display:flex; gap:8px; margin-top:12px; justify-content:flex-end;">
+            <button type="submit" class="btn btn-primary">Daftar</button>
+            <button type="button" id="switch-to-login" class="btn btn-outline">Kembali</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="gh-toast" class="gh-toast" aria-hidden="true"></div>
+
+  <script src="slider.js"></script>
+  <script src="auth.js"></script>
+  <script src="gamify.js"></script>
+  <script src="consultation.js"></script>
+</body>
+</html>
